@@ -84,6 +84,14 @@ console.log(interpretExit('grep foo file.txt', 1))
     git diff main...HEAD | grep '^+' | sed 's/^+//' | npx sec-command-warning --stdin
 ```
 
+## Sponsor ☕
+
+If this tool saved you from accidentally deleting production data, consider buying me a coffee:
+
+<a href="https://afdian.com/a/1760535595">
+  <img src="https://img.shields.io/badge/爱发电-赞助-blue?style=for-the-badge&logo=github" width="200" />
+</a>
+
 ## License
 
 MIT
