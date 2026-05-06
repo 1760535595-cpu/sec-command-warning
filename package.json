@@ -1,0 +1,42 @@
+{
+    "name":  "@xiaopin44/sec-command-warning",
+    "version":  "1.0.0",
+    "description":  "Detect dangerous shell commands (rm -rf, DROP TABLE, git force push, etc.) before they execute. CLI tool for CI/CD and development security.",
+    "keywords":  [
+                     "security",
+                     "cli",
+                     "dangerous-commands",
+                     "shell-security",
+                     "devsecops",
+                     "rm-rf-protection",
+                     "git-safety"
+                 ],
+    "homepage":  "https://github.com/xiaodi/sec-command-warning",
+    "bugs":  {
+                 "url":  "https://github.com/xiaodi/sec-command-warning/issues"
+             },
+    "license":  "MIT",
+    "author":  "Xiaodi \u003cxiaodi@example.com\u003e",
+    "type":  "module",
+    "main":  "check.js",
+    "bin":  {
+                "sec-warn":  "./cli.js",
+                "sec-command-warning":  "./cli.js"
+            },
+    "files":  [
+                  "check.js",
+                  "cli.js",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/xiaodi/sec-command-warning.git"
+                   },
+    "publishConfig":  {
+                          "access":  "public"
+                      }
+}
